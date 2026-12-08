@@ -1,5 +1,5 @@
 
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, render_template
 from config import Config
 from services.ai_service import analyze_transcript
 from database.db import (
@@ -25,7 +25,7 @@ if not app.config["GROQ_API_KEY"]:
 
 @app.route("/")
 def home():
-    return "MeetBrief backend is running!"
+    return render_template("index.html")
 
 
 @app.route("/api/analyze", methods=["POST"])
