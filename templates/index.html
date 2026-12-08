@@ -1,0 +1,135 @@
+
+{% extends "base.html" %}
+
+{% block title %}MeetBrief | Smarter Meeting Minutes{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            AI-POWERED MEETING INTELLIGENCE
+        </span>
+
+        <h1>
+            Meetings happen.<br>
+            <span>MeetBrief remembers.</span>
+        </h1>
+
+        <p class="hero-description">
+            Turn lengthy meeting conversations into structured summaries,
+            clear decisions, and actionable tasks — all in seconds.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#features" class="btn-primary">
+                Get Started →
+            </a>
+
+            <a href="#features" class="btn-secondary">
+                Explore Features
+            </a>
+        </div>
+
+        <div class="hero-note">
+            Less time writing minutes. More time getting things done.
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="preview-card">
+
+            <div class="preview-header">
+                <div>
+                    <span class="preview-label">MEETING SUMMARY</span>
+                    <h3>Website Launch Planning</h3>
+                </div>
+                <span class="status-badge">AI Generated</span>
+            </div>
+
+            <div class="preview-section">
+                <h4>Executive Summary</h4>
+                <p>
+                    The team discussed the upcoming website launch,
+                    development progress, and testing responsibilities.
+                </p>
+            </div>
+
+            <div class="preview-section">
+                <h4>Key Decisions</h4>
+                <ul>
+                    <li>Website launch scheduled for December 15</li>
+                    <li>Frontend development deadline: December 10</li>
+                </ul>
+            </div>
+
+            <div class="preview-section">
+                <h4>Action Items</h4>
+
+                <div class="task-row">
+                    <span>Complete frontend</span>
+                    <span class="task-owner">Rahul</span>
+                </div>
+
+                <div class="task-row">
+                    <span>Handle testing</span>
+                    <span class="task-owner">Priya</span>
+                </div>
+            </div>
+
+            <div class="preview-footer">
+                Generated with MeetBrief AI
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features" id="features">
+
+    <div class="section-heading">
+        <span class="hero-tag">WHAT MEETBRIEF DOES</span>
+        <h2>Everything important. Nothing missed.</h2>
+        <p>
+            Your meeting conversations, organized into information
+            your team can actually use.
+        </p>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">✦</div>
+            <h3>Smart Summaries</h3>
+            <p>Get concise summaries of lengthy meeting discussions.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">✓</div>
+            <h3>Action Items</h3>
+            <p>Identify tasks, responsible people, and deadlines.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">◈</div>
+            <h3>Clear Decisions</h3>
+            <p>Keep track of decisions and unresolved questions.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">↗</div>
+            <h3>Meeting History</h3>
+            <p>Access previously analyzed meetings whenever you need them.</p>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
