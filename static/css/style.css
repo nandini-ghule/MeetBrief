@@ -98,6 +98,7 @@ body {
     font-size: 13px;
     border-top: 1px solid var(--border);
     background: var(--surface);
+    line-height: 1.6;
 }
 
 /* ===== RESPONSIVE DESIGN ===== */
