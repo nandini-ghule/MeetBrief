@@ -72,6 +72,11 @@ body {
 
 .nav-links a:hover {
     color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-links a {
+    transition: color 0.2s ease, transform 0.2s ease;
 }
 
 /* ===== MAIN CONTENT ===== */
