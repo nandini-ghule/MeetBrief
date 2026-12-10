@@ -68,6 +68,9 @@ body {
     font-size: 14px;
     font-weight: 500;
     transition: color 0.2s ease;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
 }
 
 .nav-links a:hover {
