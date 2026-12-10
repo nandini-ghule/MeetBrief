@@ -399,3 +399,12 @@ body {
 html {
     scroll-behavior: smooth;
 }
+
+/* ===== KEYBOARD ACCESSIBILITY ===== */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+    border-radius: 5px;
+}
