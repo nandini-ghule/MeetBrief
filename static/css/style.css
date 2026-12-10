@@ -453,3 +453,19 @@ button:focus-visible {
 .skip-link:focus {
     top: 15px;
 }
+
+/* ===== MOBILE FEATURE SPACING ===== */
+
+@media (max-width: 500px) {
+    .features {
+        padding: 45px 0 25px;
+    }
+
+    .feature-grid {
+        gap: 14px;
+    }
+
+    .feature-card {
+        padding: 22px;
+    }
+}
