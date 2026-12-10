@@ -424,3 +424,15 @@ button:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* ===== FEATURE CARD LAYOUT ===== */
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 180px;
+}
+
+.feature-card p {
+    flex-grow: 1;
+}
