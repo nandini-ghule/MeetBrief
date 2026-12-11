@@ -226,6 +226,7 @@ body {
     border: 1px solid var(--border);
     border-radius: 17px;
     box-shadow: 0 20px 55px rgba(45, 35, 100, 0.09);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .preview-header {
@@ -487,4 +488,9 @@ h3 {
 
 p {
     text-wrap: pretty;
+}
+
+.preview-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 25px 60px rgba(45, 35, 100, 0.13);
 }
