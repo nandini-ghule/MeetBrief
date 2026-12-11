@@ -494,3 +494,10 @@ p {
     transform: translateY(-4px);
     box-shadow: 0 25px 60px rgba(45, 35, 100, 0.13);
 }
+
+@media (max-width: 500px) {
+    .hero-buttons a {
+        text-align: center;
+        flex: 1 1 140px;
+    }
+}
