@@ -508,3 +508,9 @@ p {
     background: #6750e8;
     color: #ffffff;
 }
+
+/* ===== MEETING PREVIEW LIST SPACING ===== */
+
+.preview-section li + li {
+    margin-top: 5px;
+}
