@@ -231,11 +231,13 @@ body {
 
 .preview-header {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-start;
     gap: 10px;
     padding-bottom: 22px;
     border-bottom: 1px solid var(--border);
+    
 }
 
 .preview-label {
