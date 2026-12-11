@@ -355,6 +355,11 @@ body {
     color: var(--primary);
     font-size: 20px;
     margin-bottom: 18px;
+    transition: transform 0.2s ease;
+}
+
+.feature-card:hover .feature-icon {
+    transform: scale(1.08);
 }
 
 .feature-card h3 {
