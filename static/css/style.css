@@ -102,6 +102,7 @@ body {
     border-top: 1px solid var(--border);
     background: var(--surface);
     line-height: 1.6;
+    letter-spacing: 0.2px;
 }
 
 /* ===== RESPONSIVE DESIGN ===== */
