@@ -514,3 +514,9 @@ p {
 .preview-section li + li {
     margin-top: 5px;
 }
+
+/* ===== TASK ROW SEPARATORS ===== */
+
+.task-row + .task-row {
+    border-top: 1px solid var(--border);
+}
