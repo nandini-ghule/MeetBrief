@@ -537,3 +537,7 @@ p {
     line-height: 1.5;
     letter-spacing: 0.2px;
 }
+
+:target {
+    scroll-margin-top: 90px;
+}
