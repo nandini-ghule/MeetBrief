@@ -528,3 +528,7 @@ p {
 .feature-card h3 {
     line-height: 1.4;
 }
+
+.task-row span:first-child {
+    overflow-wrap: anywhere;
+}
