@@ -16,15 +16,17 @@
 <body>
 
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
+    
     <header class="navbar">
-        <a href="{{ url_for('home') }}" class="logo">
-            Meet<span>Brief</span>
-        </a>
+        <div class="brand">
+            <a href="{{ url_for('home') }}" class="logo">
+                Meet<span>Brief</span>
+            </a>
 
-        <nav class="nav-links" aria-label="Main navigation">
-           <a href="{{ url_for('home') }}">Home</a>
-        </nav>
+            <p class="brand-tagline">
+                Less time writing minutes. More time getting things done.
+            </p>
+        </div>
 
     <main class="main-content" id="main-content">
         {% block content %}
