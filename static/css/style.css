@@ -532,3 +532,8 @@ p {
 .task-row span:first-child {
     overflow-wrap: anywhere;
 }
+
+.preview-section h4 {
+    line-height: 1.5;
+    letter-spacing: 0.2px;
+}
