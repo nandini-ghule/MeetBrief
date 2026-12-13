@@ -524,3 +524,7 @@ p {
 .task-row + .task-row {
     border-top: 1px solid var(--border);
 }
+
+.feature-card h3 {
+    line-height: 1.4;
+}
