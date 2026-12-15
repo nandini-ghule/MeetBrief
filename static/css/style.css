@@ -581,3 +581,11 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+/* ===== BUTTON ACTIVE FEEDBACK ===== */
+
+button:active,
+.btn-primary:active,
+.btn-secondary:active {
+    transform: scale(0.98);
+}
