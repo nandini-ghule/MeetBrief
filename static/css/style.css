@@ -574,3 +574,10 @@ body {
     outline-offset: 5px;
     border-radius: 4px;
 }
+
+/* ===== SMOOTH IMAGE RENDERING ===== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
