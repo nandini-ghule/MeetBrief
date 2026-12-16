@@ -611,3 +611,8 @@ select,
 button {
     font: inherit;
 }
+
+:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
