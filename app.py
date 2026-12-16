@@ -123,7 +123,12 @@ def analyze():
 @app.route("/api/meetings", methods=["GET"])
 def meeting_history():
 
-    search = request.args.get("search", "")
+    search = request.args.get("search", "").strip()
+
+    if len(search) > 100:
+        return jsonify({
+            "error": "Search query is too long."
+        }), 400
 
     meetings = get_all_meetings(search)
 
