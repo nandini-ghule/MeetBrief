@@ -34,6 +34,7 @@ def health_check():
         "message": "MeetBrief backend is running."
     }), 200
 
+
 @app.route("/api/analyze", methods=["POST"])
 def analyze():
 
@@ -46,31 +47,47 @@ def analyze():
                 "error": "No input data received."
             }), 400
 
-            transcript = data.get("transcript", "")
-            meeting_title = data.get("meeting_title", "")
-            meeting_type = data.get(
-                "meeting_type",
-                "General Discussion"
-            )
+        transcript = data.get("transcript", "")
+        meeting_title = data.get("meeting_title", "")
+        meeting_type = data.get(
+            "meeting_type",
+            "General Discussion"
+        )
 
-            if not isinstance(transcript, str):
-                return jsonify({
-                    "error": "Transcript must be a text value."
-                }), 400
+        # Validate input types
+        if not isinstance(transcript, str):
+            return jsonify({
+                "error": "Transcript must be a text value."
+            }), 400
 
-            if not isinstance(meeting_title, str):
-                return jsonify({
-                    "error": "Meeting title must be a text value."
-                }), 400
+        if not isinstance(meeting_title, str):
+            return jsonify({
+                "error": "Meeting title must be a text value."
+            }), 400
 
-            if not isinstance(meeting_type, str):
-                return jsonify({
-                    "error": "Meeting type must be a text value."
-                }), 400
+        if not isinstance(meeting_type, str):
+            return jsonify({
+                "error": "Meeting type must be a text value."
+            }), 400
 
-            transcript = transcript.strip()
-            meeting_title = meeting_title.strip()
-            meeting_type = meeting_type.strip()
+        # Remove unnecessary whitespace
+        transcript = transcript.strip()
+        meeting_title = meeting_title.strip()
+        meeting_type = meeting_type.strip()
+
+        # Validate meeting metadata
+        if len(meeting_title) > 150:
+            return jsonify({
+                "error": "Meeting title cannot exceed 150 characters."
+            }), 400
+
+        if len(meeting_type) > 100:
+            return jsonify({
+                "error": "Meeting type cannot exceed 100 characters."
+            }), 400
+
+        if not meeting_type:
+            meeting_type = "General Discussion"
 
         # Validate transcript
         if not transcript:
