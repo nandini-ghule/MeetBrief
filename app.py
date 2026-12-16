@@ -196,6 +196,11 @@ def action_items_list():
     status = request.args.get("status", "")
     meeting_id = request.args.get("meeting_id", type=int)
 
+    if meeting_id is not None and meeting_id < 1:
+        return jsonify({
+            "error": "Meeting ID must be a positive integer."
+        }), 400
+
     allowed_statuses = [
         "Pending",
         "In Progress",
