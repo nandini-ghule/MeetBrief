@@ -627,3 +627,7 @@ textarea::placeholder {
     background: #6750e8;
     color: #ffffff;
 }
+
+html {
+    scroll-padding-top: 90px;
+}
