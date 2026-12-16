@@ -616,3 +616,9 @@ button {
     outline: 3px solid var(--primary);
     outline-offset: 3px;
 }
+
+input::placeholder,
+textarea::placeholder {
+    color: #9999aa;
+    opacity: 1;
+}
