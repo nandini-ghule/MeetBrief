@@ -46,12 +46,31 @@ def analyze():
                 "error": "No input data received."
             }), 400
 
-        transcript = data.get("transcript", "").strip()
-        meeting_title = data.get("meeting_title", "")
-        meeting_type = data.get(
-            "meeting_type",
-            "General Discussion"
-        )
+            transcript = data.get("transcript", "")
+            meeting_title = data.get("meeting_title", "")
+            meeting_type = data.get(
+                "meeting_type",
+                "General Discussion"
+            )
+
+            if not isinstance(transcript, str):
+                return jsonify({
+                    "error": "Transcript must be a text value."
+                }), 400
+
+            if not isinstance(meeting_title, str):
+                return jsonify({
+                    "error": "Meeting title must be a text value."
+                }), 400
+
+            if not isinstance(meeting_type, str):
+                return jsonify({
+                    "error": "Meeting type must be a text value."
+                }), 400
+
+            transcript = transcript.strip()
+            meeting_title = meeting_title.strip()
+            meeting_type = meeting_type.strip()
 
         # Validate transcript
         if not transcript:
