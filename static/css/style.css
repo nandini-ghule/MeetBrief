@@ -631,3 +631,20 @@ textarea::placeholder {
 html {
     scroll-padding-top: 90px;
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .navbar,
+    footer,
+    button {
+        display: none !important;
+    }
+
+    main {
+        padding: 0;
+    }
+}
