@@ -622,3 +622,8 @@ textarea::placeholder {
     color: #9999aa;
     opacity: 1;
 }
+
+::selection {
+    background: #6750e8;
+    color: #ffffff;
+}
