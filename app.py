@@ -27,6 +27,12 @@ if not app.config["GROQ_API_KEY"]:
 def home():
     return render_template("index.html")
 
+@app.route("/api/health", methods=["GET"])
+def health_check():
+    return jsonify({
+        "success": True,
+        "message": "MeetBrief backend is running."
+    }), 200
 
 @app.route("/api/analyze", methods=["POST"])
 def analyze():
